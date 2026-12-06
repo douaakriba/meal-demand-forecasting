@@ -43,8 +43,8 @@ cafeteria managers.
 Requires **Python 3.10 or newer**.
 
 ```bash
-git clone https://github.com/<douaakriba>/<meal-demand-forecasting>.git
-cd <meal-demand-forecasting>
+git clone https://github.com/douaakriba/meal-demand-forecasting.git
+cd meal-demand-forecasting
 
 python -m venv .venv
 # Windows (PowerShell):  .venv\Scripts\Activate.ps1
