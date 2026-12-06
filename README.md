@@ -43,8 +43,8 @@ cafeteria managers.
 Requires **Python 3.10 or newer**.
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/<douaakriba>/<meal-demand-forecasting>.git
+cd <meal-demand-forecasting>
 
 python -m venv .venv
 # Windows (PowerShell):  .venv\Scripts\Activate.ps1
@@ -128,14 +128,3 @@ The identity-based split is not needed: the data contains no individuals, only a
 - Less reliable on holidays, special events and unusual demand spikes. Use as decision support with a safety margin.
 - No personal data is used.
 
-## Team
-
-| Member | Role (Data / Modelling / Evaluation / Integration) |
-|---|---|
-| _Name 1_ | _…_ |
-| _Name 2_ | _…_ |
-
-## License
-
-Code and generated data: free to use for educational purposes. Add a `LICENSE` file (for example MIT) if you want to
-make this explicit.
